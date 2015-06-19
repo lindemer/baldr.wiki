@@ -7,3 +7,9 @@ We here at Le Laboratoire des Signaux et Systemes specialize in a topic known as
 
 ## How does baldr model physics?
 baldr does all the physics modelling in /scripts/models.py. It may not look like much, but the mathematical models of a quadrotor drone are, in fact, very simple. When you run the simulation in Blender, Blender's physics engine plays no role in moving the drone. It's only used for rendering.
+
+## How does baldr track trajectories?
+Trajectory tracking is done in /scripts/controllers.py. The content of this file will likely require a strong understanding of engineering math, however we will release a complete explanation of the derivation of all the controllers in the coming days for those who are interested.
+
+## How does baldr generate optimal trajectories?
+We use an algorithm described in this article <http://groups.csail.mit.edu/rrg/papers/Richter_ISRR13.pdf> to calculate what's known as a "minimum-snap trajectory". You may have heard of this from this awesome TED talk where three quadrotors play catch with a human: <http://www.ted.com/talks/raffaello_d_andrea_the_astounding_athletic_power_of_quadcopters?language=en>. This is a very clever numerical method for determining a feasible path through a set of waypoints. The term "minimum-snap" refers to the fact that the trajectory is optimized to reduce the fourth derivative on the x- and y-axes. This, in effect, minimizes the acrobatic manouvering required of the drone to hit all the waypoints.
