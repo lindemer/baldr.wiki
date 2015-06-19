@@ -13,3 +13,6 @@ Trajectory tracking is done in /scripts/controllers.py. The content of this file
 
 ## How does baldr generate optimal trajectories?
 We use an algorithm (which you'll find in /scripts/snap.py) described in this article <http://groups.csail.mit.edu/rrg/papers/Richter_ISRR13.pdf> to calculate what's known as a "minimum-snap trajectory". You may have heard of this from that awesome TED talk where three quadrotors play catch with a human: <http://www.ted.com/talks/raffaello_d_andrea_the_astounding_athletic_power_of_quadcopters?language=en>. This is a very clever numerical method for determining a feasible path through a set of waypoints. The term "minimum-snap" refers to the fact that the trajectory is optimized to reduce the fourth derivative on the x- and y-axes. This, in effect, minimizes the acrobatic manouvering required of the drone to hit all the waypoints.
+
+## How does baldr create a feedback loop?
+A feedback loop is constructed using SciPy's integration tools. Why integration? Well, the physical models for many systems are most easily described as a system of differential equations. You'll find more information than you care to know on that topic in chapter 2 of this thesis: <http://biblion.epfl.ch/EPFL/theses/2007/3727/EPFL_TH3727.pdf>. 
