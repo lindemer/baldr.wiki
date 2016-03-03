@@ -1,3 +1,0 @@
-baldr is a work-in-progress. We released Version 1.0 as a platform to be expanded however contributors see fit. Virtually any vehicle can be simulated with the same framework that is provided by baldr; all that's missing are the mathematical models and controllers. We originally began its development to test new flight controller designs, and to use it as a teaching tool in a master's-level course at Universite Paris-Sud. 
-
-We were very surprised by the warm reception of our initial release (10,000+ views in 72 hours, thanks to Reddit) and would love to hear from anyone willing to help us make baldr more user-friendly, or are considering to use the software for research or teaching purposes.
